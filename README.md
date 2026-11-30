@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Active Development Notice:** An updated version of **this repo (GYM_XPLANE_ML)** is currently under active development. Expect breaking changes, structural updates, and new simulator integrations soon. Check the [Aero-Intelligence]([docs/research_roadmap.md](https://github.com/adderbyte/aero-intelligence)) for upcoming milesotnes.
+
+
 ---------------------------------------------
 ##### XPlane_ML_Reinforcement_Learning_Autopilot
 -------------------------------------------------
