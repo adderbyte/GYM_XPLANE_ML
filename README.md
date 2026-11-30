@@ -1,6 +1,8 @@
 > [!IMPORTANT]
-> **Active Development Notice:** An updated version of **this repo (GYM_XPLANE_ML)** is currently under active development. Expect breaking changes, structural updates, and new simulator integrations soon. Check the [Aero-Intelligence]([docs/research_roadmap.md](https://github.com/adderbyte/aero-intelligence)) for upcoming milesotnes.
+> **Active Development Notice:** An updated version of **this repo (GYM_XPLANE_ML)** is currently under  development. Check  [Aero-Intelligence]([docs/research_roadmap.md](https://github.com/adderbyte/aero-intelligence)) for upcoming milesotnes.
 
+![Status](https://img.shields.io/badge/Status-Updated_Version_In_Development-orange?style=for-the-badge)
+> **Note:**  See [`aero-intelligence`](https://github.com/adderbyte/aero-intelligence).
 
 ---------------------------------------------
 ##### XPlane_ML_Reinforcement_Learning_Autopilot
